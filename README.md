@@ -12,7 +12,8 @@ It started in Brazil and the app is still only in Brazilian Portuguese. English 
 
 - **1,997 remotes** in 21 kinds of device, stored on the phone.
 - **Finds the right code for you:** asks whether the device is on, then tries the most common code of the brand first.
-- **Air conditioners:** 17 signal types built from scratch (mode, temperature, fan, vane and extras such as turbo and sleep).
+- **Air conditioners:** 17 signal types, ported from IRremoteESP8266, that send the whole setting at once (mode, temperature, fan, vane
+  and extras such as turbo and sleep).
 - **Shortcuts, routines and sleep timer,** home-screen widget, notification remote and quick-settings tile.
 - **Voice commands in Portuguese,** through the phone's own speech recognizer.
 - **Samsung, LG and Roku TVs over the home Wi-Fi,** without pointing the phone.
@@ -22,15 +23,15 @@ It started in Brazil and the app is still only in Brazilian Portuguese. English 
 Please read this before trusting it with your device:
 
 - Infrared: one Android 13 phone controlling one LG TV.
-- Air conditioners: checked byte by byte against IRremoteESP8266's captures and tests on a PC, **not** yet on a real unit.
+- Air conditioners: checked on a PC against values from IRremoteESP8266's captures and tests (some types only in part), **not** yet on a real unit.
 - Wi-Fi TVs: checked against simulated TVs on a PC, **not** yet on a real one.
 
 Reports from other phones and devices are the most useful contribution. See [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Help cover more of the world
 
-Many brands sold in Latin America, India, Africa and Southeast Asia have no public-domain code yet, including
-Brazilian ones such as Philco, Semp and Multilaser. You can [add a remote](remotes/README.md), report a test or ask
+Many brands sold in Latin America, India, Africa and Southeast Asia have no recorded code in the public-domain
+folders this app is built from, including Brazilian ones such as Philco, Semp and Multilaser. You can [add a remote](remotes/README.md), report a test or ask
 for a missing brand. `python -I tools/coverage.py` shows what is missing.
 
 ## Build
