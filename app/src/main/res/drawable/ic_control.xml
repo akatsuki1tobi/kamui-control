@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- KAMUI Control: red seal, three blades, green eye. Drawn for this project. -->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="48dp" android:height="48dp" android:viewportWidth="100" android:viewportHeight="100">
+    <path android:fillColor="#FFE5383B" android:pathData="M23,0h54a23,23 0 0,1 23,23v54a23,23 0 0,1 -23,23h-54a23,23 0 0,1 -23,-23v-54a23,23 0 0,1 23,-23z" />
+    <path android:strokeColor="#FFFFFFFF" android:strokeWidth="3" android:fillColor="#00000000"
+        android:pathData="M24,9h52a10,10 0 0,1 10,10v62a10,10 0 0,1 -10,10h-52a10,10 0 0,1 -10,-10v-62a10,10 0 0,1 10,-10z" />
+    <group android:pivotX="50" android:pivotY="50" android:scaleX="0.72" android:scaleY="0.72" android:rotation="15">
+        <path android:fillColor="#FF0A0A0B" android:pathData="M50,44C56,30 68,22 84,22C72,30 64,42 60,56Z M55.2,53C64.3,65.2 65.2,79.6 57.2,93.4C56.3,79.1 49.9,66.1 39.8,55.7Z M44.8,53C29.7,54.8 16.8,48.4 8.8,34.6C21.7,41 36.1,41.9 50.2,38.3Z" />
+    </group>
+    <path android:fillColor="#FF3DDC84" android:pathData="M43.5,50a6.5,6.5 0 1,0 13,0a6.5,6.5 0 1,0 -13,0z" />
+</vector>

@@ -1,0 +1,123 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:background="@drawable/q_bg"
+    android:orientation="vertical"
+    android:padding="2dp">
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:gravity="center_vertical"
+        android:orientation="horizontal">
+        <TextView
+            android:id="@+id/q_title"
+            android:layout_width="0dp"
+            android:layout_height="wrap_content"
+            android:layout_weight="1"
+            android:ellipsize="end"
+            android:maxLines="1"
+            android:paddingStart="6dp"
+            android:paddingTop="3dp"
+            android:paddingBottom="3dp"
+            android:text="KAMUI Control"
+            android:textColor="#FFE5383B"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+        <TextView
+            android:id="@+id/q_open"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:paddingStart="10dp"
+            android:paddingEnd="8dp"
+            android:paddingTop="3dp"
+            android:paddingBottom="3dp"
+            android:text="ABRIR ›"
+            android:textColor="#FFB0B0B0"
+            android:textSize="11sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal">
+        <TextView
+            android:id="@+id/q_power"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_margin="2dp"
+            android:layout_weight="1"
+            android:background="@drawable/q_btn_red"
+            android:gravity="center"
+            android:maxLines="1"
+            android:text="LIGA"
+            android:textColor="#FFF2F2F2"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+        <TextView
+            android:id="@+id/q_voldn"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_margin="2dp"
+            android:layout_weight="1"
+            android:background="@drawable/q_btn"
+            android:gravity="center"
+            android:maxLines="1"
+            android:text="VOL −"
+            android:textColor="#FFF2F2F2"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+        <TextView
+            android:id="@+id/q_volup"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_margin="2dp"
+            android:layout_weight="1"
+            android:background="@drawable/q_btn"
+            android:gravity="center"
+            android:maxLines="1"
+            android:text="VOL +"
+            android:textColor="#FFF2F2F2"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+        <TextView
+            android:id="@+id/q_mute"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_margin="2dp"
+            android:layout_weight="1"
+            android:background="@drawable/q_btn"
+            android:gravity="center"
+            android:maxLines="1"
+            android:text="MUDO"
+            android:textColor="#FFF2F2F2"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+        <TextView
+            android:id="@+id/q_chdn"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_margin="2dp"
+            android:layout_weight="1"
+            android:background="@drawable/q_btn"
+            android:gravity="center"
+            android:maxLines="1"
+            android:text="CH −"
+            android:textColor="#FFF2F2F2"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+        <TextView
+            android:id="@+id/q_chup"
+            android:layout_width="0dp"
+            android:layout_height="38dp"
+            android:layout_margin="2dp"
+            android:layout_weight="1"
+            android:background="@drawable/q_btn"
+            android:gravity="center"
+            android:maxLines="1"
+            android:text="CH +"
+            android:textColor="#FFF2F2F2"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+    </LinearLayout>
+</LinearLayout>

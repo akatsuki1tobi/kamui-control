@@ -1,0 +1,41 @@
+# Brands we want recorded codes for: region; kind; brand
+# kind is a category of kc_index.json (tv, ac, sat, box...). Add a line if your brand is missing.
+# tools/coverage.py compares this list with the codes the app ships.
+Brazil; tv; Philco
+Brazil; tv; Semp
+Brazil; tv; Multilaser
+Brazil; tv; Britania
+Brazil; tv; AOC
+Brazil; tv; Positivo
+Brazil; ac; Elgin
+Brazil; ac; Consul
+Brazil; ac; Brastemp
+Brazil; ac; Springer
+Brazil; ac; Komeco
+Latin America; tv; Noblex
+Latin America; tv; BGH
+Latin America; tv; Ken Brown
+Latin America; tv; Kalley
+Latin America; tv; Challenger
+Latin America; tv; Daewoo
+India; tv; Videocon
+India; tv; Onida
+India; tv; BPL
+India; tv; Micromax
+India; tv; Vu
+India; ac; Voltas
+India; ac; Blue Star
+India; ac; Godrej
+India; ac; Lloyd
+Africa; tv; Syinix
+Africa; tv; Bruhm
+Africa; tv; Itel
+Africa; tv; Nasco
+Africa; tv; Skyworth
+Africa; tv; Hisense
+Southeast Asia; tv; Polytron
+Southeast Asia; tv; Coocaa
+Southeast Asia; tv; Changhong
+Southeast Asia; tv; Devant
+Southeast Asia; tv; Asanzo
+Southeast Asia; ac; Casper
